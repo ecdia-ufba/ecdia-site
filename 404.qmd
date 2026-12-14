@@ -1,0 +1,11 @@
+---
+pagetitle: "Página não encontrada · ECD-IA · UFBA"
+---
+
+```{=html}
+<div class="page-head column-screen"><div class="wrap">
+  <div class="kicker">erro 404</div>
+  <h1>Página não encontrada</h1>
+  <p>O endereço pode ter mudado. Volte à <a href="/" style="color:#4CC3E0">página inicial</a> ou veja a <a href="/selecao.html" style="color:#4CC3E0">Seleção 2027</a>.</p>
+</div></div>
+```

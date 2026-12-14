@@ -10,8 +10,9 @@ Site da Especialização em Ciência de Dados e Inteligência Artificial (Depart
 | Sobre o curso | `sobre.qmd` |
 | Disciplinas | `disciplinas.qmd` |
 | Corpo docente | `docentes.qmd` (fotos em `img/docentes/`) |
-| TCC | `tcc.qmd` (modelos em `downloads/`) |
+| TCC | `tcc.qmd` (modelos LaTeX, Overleaf e Word em `downloads/`) |
 | Seleção 2027 | `selecao.qmd` (edital em `downloads/`) |
+| Perguntas frequentes | `duvidas.qmd` |
 | Contato | `contato.qmd` |
 
 Menu, rodapé e fontes: `_quarto.yml`. Cores e estilos: `styles/ecdia.scss`.
@@ -24,6 +25,12 @@ quarto render    # gera o HTML estático em _site/
 ```
 
 O conteúdo de `_site/` é o que vai para o servidor (ecdia.ufba.br). A imagem da assinatura de e-mail fica em `img/ecdia-assinatura-email.png`, no endereço `https://ecdia.ufba.br/img/ecdia-assinatura-email.png`.
+
+## Aviso de inscrições e Overleaf
+
+O aviso amarelo no topo de todas as páginas é definido em `website.announcement` no `_quarto.yml`: altere o texto ou apague o bloco quando as inscrições fecharem.
+
+Os botões "Abrir no Overleaf" da página TCC usam `https://www.overleaf.com/docs?snip_uri=...` apontando para os .zip em `https://ecdia.ufba.br/downloads/`. Só funcionam depois de o site estar publicado nesse endereço.
 
 ## GitHub
 

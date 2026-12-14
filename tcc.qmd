@@ -12,65 +12,58 @@ pagetitle: "TCC · ECD-IA · UFBA"
 
 ::: {.wrap}
 
+## Modelos oficiais
+
+Use os modelos da ECD-IA, com a identidade visual do curso e as normas da ABNT. Há versões para LaTeX, para o Overleaf e para Word.
+
+```{=html}
+<div class="modelos">
+  <div class="modelo">
+    <div class="modelo-tag">LaTeX · Overleaf</div>
+    <h3>Monografia ou relatório técnico</h3>
+    <p>Capa, folha de rosto, folha de aprovação, resumo, abstract, listas, sumário, capítulos, referências e apêndices.</p>
+    <a class="btn-azul" href="https://www.overleaf.com/docs?snip_uri=https://ecdia.ufba.br/downloads/ECD-IA_TCC_monografia_Overleaf.zip&amp;engine=pdflatex" target="_blank" rel="noopener">Abrir no Overleaf ↗</a>
+    <div class="modelo-links"><a href="downloads/ECD-IA_TCC_monografia_Overleaf.zip">Baixar .zip</a> · <a href="downloads/ECD-IA_TCC_exemplo_monografia.pdf">Ver exemplo em PDF</a></div>
+  </div>
+  <div class="modelo">
+    <div class="modelo-tag">LaTeX · Overleaf</div>
+    <h3>Artigo científico</h3>
+    <p>Formato de artigo, com no mínimo 10 páginas, na mesma identidade visual e com referências ABNT.</p>
+    <a class="btn-azul" href="https://www.overleaf.com/docs?snip_uri=https://ecdia.ufba.br/downloads/ECD-IA_TCC_artigo_Overleaf.zip&amp;engine=pdflatex" target="_blank" rel="noopener">Abrir no Overleaf ↗</a>
+    <div class="modelo-links"><a href="downloads/ECD-IA_TCC_artigo_Overleaf.zip">Baixar .zip</a> · <a href="downloads/ECD-IA_TCC_exemplo_artigo.pdf">Ver exemplo em PDF</a></div>
+  </div>
+  <div class="modelo">
+    <div class="modelo-tag">Word</div>
+    <h3>Monografia em Word</h3>
+    <p>Para quem prefere o Word ou o LibreOffice: modelo ABNT com capa, elementos pré-textuais e estilos prontos.</p>
+    <a class="btn-azul" href="downloads/ECD-IA_modelo_TCC_Word.docx">Baixar .docx</a>
+    <div class="modelo-links"><a href="downloads/ECD-IA_template_TCC_LaTeX.zip">Pacote LaTeX completo (.zip)</a></div>
+  </div>
+</div>
+```
+
+::: {.caixa}
+**Como usar no Overleaf.** O botão *Abrir no Overleaf* cria uma cópia do modelo na sua conta do [Overleaf](https://www.overleaf.com), gratuita, sem instalar nada. Se preferir, baixe o .zip e, no Overleaf, escolha *New Project › Upload Project*. Compile com **pdfLaTeX**: o modelo usa a classe `ecdia-tcc` (baseada no abnTeX2) e as fontes IBM Plex, que já vêm no Overleaf. Para trabalhar com o orientador, use *Share* e convide-o por e-mail.
+:::
+
 ::: {.duas}
 ::: {}
 ## Como funciona
 
-- Elaborado **individualmente ou em dupla**, sob orientação de um docente do quadro permanente do curso.
+- Elaborado **individualmente ou em dupla**, com orientador designado do corpo docente do curso (o orientador, ou pelo menos um entre orientador e coorientador, é docente da UFBA).
 - Formato de **monografia**, **relatório técnico** ou **artigo científico** (mínimo de 10 páginas).
-- **Defesa presencial e pública** no IME/UFBA, perante banca examinadora.
+- **Defesa presencial e pública** no IME/UFBA, perante banca examinadora indicada pelo Colegiado.
 - Aprovação com nota mínima **5,0**.
-- Prazo máximo: três semanas após a conclusão do terceiro quadrimestre (data limite prevista: **30/06/2028**).
-
-As três disciplinas de *Projeto em Ciência de Dados e IA* acompanham a construção do trabalho desde a proposta inicial.
+- Prazo máximo: três semanas após a conclusão do terceiro quadrimestre.
 :::
 
 ::: {}
-## Modelos de documento
+## Do projeto à defesa
 
-Use os modelos oficiais da ECD-IA, com a identidade visual do curso e as normas ABNT.
+As três disciplinas de *Projeto em Ciência de Dados e IA*, uma em cada quadrimestre, acompanham a construção do trabalho: metodologia e proposta no 1º quadrimestre, desenvolvimento no 2º e consolidação no 3º. Os temas são, de preferência, problemas reais de organizações públicas e privadas da Bahia e do Nordeste.
 
-```{=html}
-<div class="downloads">
-  <a href="downloads/ECD-IA_template_TCC_LaTeX.zip"><span class="ext">ZIP</span><span><b>Modelo LaTeX</b> · monografia e artigo (abnTeX2, compatível com Overleaf)</span></a>
-  <a href="downloads/ECD-IA_modelo_TCC_Word.docx"><span class="ext">DOCX</span><span><b>Modelo Word</b> · monografia segundo a ABNT</span></a>
-</div>
-```
-
-Primeira vez com LaTeX? O [Overleaf](https://www.overleaf.com) permite editar online, sem instalar nada: basta enviar o arquivo .zip como novo projeto.
+Após a aprovação, o aluno entrega a versão final em formato digital, que é arquivada para a emissão do certificado.
 :::
 :::
-
-## Trabalhos das turmas anteriores
-
-Alguns dos TCCs defendidos pela primeira turma da Especialização em Ciência de Dados e Big Data (2019):
-
-```{=html}
-<ul class="lista-tcc">
-<li><b>Adalberto Nuno Souza da Conceição</b>. Técnica de visualização de dados aplicada em planilhas em uma empresa de automação bancaria.</li>
-<li><b>Adriana Ferreira Lacerda</b>. Data Warehouse e Data Mining, Extraindo Conhecimento de dados Públicos Federais.</li>
-<li><b>Alã de Cerqueira Damasceno</b>. Object tracking aplicado em contagem de pessoas.</li>
-<li><b>Alex Sandro Brandão Almeida</b>. DAT – Um dashboard de ativos de TI.</li>
-<li><b>Andre Gama Rebouças</b>. Aplicação de modelos de redes neurais com retroalimentação para previsão do índice de produção industrial no Brasil.</li>
-<li><b>Bruno Almeida de Carvalho</b>. Técnicas de Machine Learning aplicadas a predição da quantidade de leitos hospitalares nos municípios do Brasil.</li>
-<li><b>Ednai Batista Alves</b>. Aplicações dos métodos de classificação da causa da mortalidade de empregados de uma companhia hidrelétrica brasileira no período de 1985 a 2011.</li>
-<li><b>Elian Conceição Luz</b>. Engenharia de features linguísticas para classificação de triplas relacionais em Galego, Português e Espanhol.</li>
-<li><b>Fabio Roberto dos Anjos Santos</b>. Governança de dados em instituições de ensino superior apoiado por um data Warehouse para estudo do planejamento de turmas.</li>
-<li><b>George Dantas Cardozo</b>. Minerando as Interações de Características em Smart-Homes.</li>
-<li><b>Gustavo Loula Castro Nunes</b>. Previsão do Índice da Indústria de Transformação Brasileiro com o Uso Redes Neurais Artificiais.</li>
-<li><b>Hamilton Batista Lima Sobrinho</b>. Técnicas de Machine Learning aplicadas a classificação de clientes de uma distribuidora de derivados de petróleo do Brasil.</li>
-<li><b>Ivalbert dos Santos Pereira</b>. Aplicação de CB-SVM em bases de dados grandes.</li>
-<li><b>Ive de Oliveira Gavazza</b>. Churm Modelling: Predição de churn para uma base de dados de instituição financeira.</li>
-<li><b>José Luís Gonçalves de Almeida</b>. Elucidando o estilo literário das obras de Machado de Assis com técnicas de PLN com mineração de texto e aprendizado de máquina.</li>
-<li><b>Júnia Cristina Ortiz Matos</b>. Youtube, redes de influência e polarização: avaliando o posicionamento político de influenciadores digitais.</li>
-<li><b>Laion Lima Boaventura</b>. Visualização Dinâmica Sobre as Empresas Brasileiras.</li>
-<li><b>Lucas Pereira da Silva Souza</b>. Desenvolvimento de um classificador usando relatos dos assistidos da defensoria pública da Bahia.</li>
-<li><b>Murilo Martins de Souza</b>. Métodos Quantitativos de Previsão de Vendas: Aplicado a uma Companhia de Insumos Agrícolas.</li>
-<li><b>Nelci dos Santos Gomes</b>. Uma arquitetura big data analytics para integração de sistemas com fontes heterogêneos.</li>
-<li><b>Thaline Ferreira Silva</b>. Aperfeiçoando a coleta de dados disponibilizados por um site do governo dos Estados Unidos através de web scraping: uma aplicação com as taxas de incidência de lesões ou doenças relacionadas ao trabalho.</li>
-<li><b>Yandreson Carvalho Cavalcante</b>. Modelo para previsão de chance de um paciente retornar para uma Unidade de Terapia Intensiva (UTI) durante a mesma hospitalização após receber alta de uma UTI.</li>
-<li><b>Mauricio Antônio Reuse de Andrade</b>. Rastreamento indoor utilizando API de reconhecimento facial da azure.</li>
-</ul>
-```
 
 :::

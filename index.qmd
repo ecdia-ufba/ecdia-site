@@ -6,7 +6,7 @@ pagetitle: "ECD-IA · Especialização em Ciência de Dados e Inteligência Arti
 <div class="hero column-screen">
   <div class="wrap hero-grid">
     <div>
-      <div class="aviso">Inscrições abertas de <b>04/01</b> a <b>28/02/2027</b></div>
+      <div class="aviso">Inscrições de <b>04/01</b> a <b>28/02/2027</b></div>
       <div class="kicker">especialização · lato sensu · a distância</div>
       <h1>Ciência de Dados e <span class="amb">Inteligência Artificial</span></h1>
       <p>Da estatística aos modelos de linguagem: uma formação sólida e aplicada, com o corpo docente do Instituto de Matemática e Estatística da UFBA.</p>
@@ -19,12 +19,12 @@ pagetitle: "ECD-IA · Especialização em Ciência de Dados e Inteligência Arti
   </div>
 </div>
 
-<div class="wrap">
+<div class="wrap fatos-wrap">
   <div class="fatos">
     <div class="fato"><div class="n">360 h</div><div class="t">de carga horária, mais o TCC</div></div>
     <div class="fato"><div class="n">12</div><div class="t">disciplinas de 30 h</div></div>
     <div class="fato"><div class="n">EAD</div><div class="t">aulas ao vivo sexta à noite e sábado</div></div>
-    <div class="fato"><div class="n">60</div><div class="t">vagas, 6 delas gratuitas</div></div>
+    <div class="fato"><div class="n">60</div><div class="t">vagas, 6 gratuitas e cotas de ações afirmativas</div></div>
     <div class="fato"><div class="n amb">abr/27</div><div class="t">início previsto das atividades</div></div>
   </div>
 </div>
@@ -32,7 +32,7 @@ pagetitle: "ECD-IA · Especialização em Ciência de Dados e Inteligência Arti
 
 ::: {.wrap}
 ```{=html}
-<section class="bloco">
+<section class="bloco column-screen">
 <div class="kicker">3ª edição</div>
 ```
 
@@ -50,6 +50,21 @@ A **ECD-IA** é a terceira edição da especialização do Departamento de Estat
 :::
 
 ```{=html}
+<section class="bloco column-screen">
+<div class="wrap">
+  <div class="kicker">por que a ECD-IA</div>
+  <h2>O que torna o curso diferente</h2>
+  <div class="cards">
+    <div class="card-e"><h3>Corpo docente de pesquisa</h3><p>Doutores do IME/UFBA com produção em estatística e aprendizado de máquina, e convidados da UFS, da UFRJ, da Fiocruz-Bahia e da PRODEB. <a href="docentes.html">Conheça o corpo docente</a>.</p></div>
+    <div class="card-e"><h3>Estatística e IA, juntas</h3><p>Fundamentos estatísticos sólidos ao lado de deep learning, LLMs e IA generativa, com visão crítica sobre limites, ética e regulação.</p></div>
+    <div class="card-e"><h3>Projetos com problemas reais</h3><p>Uma disciplina de projeto em cada quadrimestre, com casos de organizações da Bahia e do Nordeste, que conduzem ao TCC.</p></div>
+    <div class="card-e"><h3>A distância, com aulas ao vivo</h3><p>Aulas síncronas gravadas às sextas à noite e aos sábados, para conciliar com o trabalho. Só as avaliações e a defesa do TCC são presenciais.</p></div>
+    <div class="card-e"><h3>Certificado da UFBA</h3><p>Especialização lato sensu de 360 horas, com certificado de Especialista em Ciência de Dados e Inteligência Artificial.</p></div>
+    <div class="card-e"><h3>Tradição desde 2018</h3><p>Terceira edição de uma especialização cujos egressos aplicaram ciência de dados na Fiocruz, na Prefeitura de Salvador, na Coelba, na Braskem e em outras organizações.</p></div>
+  </div>
+</div>
+</section>
+
 <section class="bloco nevoa column-screen">
 <div class="wrap">
   <div class="kicker">o que você vai aprender</div>
@@ -65,7 +80,7 @@ A **ECD-IA** é a terceira edição da especialização do Departamento de Estat
 </div>
 </section>
 
-<section class="bloco">
+<section class="bloco column-screen">
 <div class="wrap duas">
   <div>
     <div class="kicker">seleção 2027</div>
@@ -89,4 +104,25 @@ A **ECD-IA** é a terceira edição da especialização do Departamento de Estat
   </div>
 </div>
 </section>
+
+<section class="bloco nevoa column-screen">
+<div class="wrap">
+  <div class="kicker">como funciona</div>
+  <h2>Da inscrição ao certificado</h2>
+  <div class="passos">
+    <div class="passo"><h3>Inscrição por e-mail</h3><p>Envie os documentos e a carta de intenções até 28/02/2027.</p></div>
+    <div class="passo"><h3>Seleção</h3><p>Análise do currículo e, se necessário, entrevista on-line. Resultado final em 22/03.</p></div>
+    <div class="passo"><h3>Três quadrimestres</h3><p>Quatro disciplinas por quadrimestre, com aulas ao vivo e avaliação presencial no final.</p></div>
+    <div class="passo"><h3>TCC e defesa</h3><p>Trabalho orientado, defendido em sessão pública no IME/UFBA.</p></div>
+  </div>
+</div>
+</section>
+
+<div class="chamada column-screen">
+  <div class="wrap">
+    <div><h2>Inscrições até 28 de fevereiro de 2027</h2><p>Leia o edital, prepare os documentos e envie a sua inscrição.</p></div>
+    <div><a class="btn-ambar" href="selecao.html">Como se inscrever</a> <a class="btn-linha" href="duvidas.html">Perguntas frequentes</a></div>
+  </div>
+</div>
+
 ```

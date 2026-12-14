@@ -13,9 +13,19 @@ website:
   description: "Especialização em Ciência de Dados e Inteligência Artificial — Departamento de Estatística, IME/UFBA. Curso a distância, 360 h."
   site-url: https://ecdia.ufba.br
   favicon: img/marca/ecdia-favicon-32.png
+  image: img/ecdia-og.png
   open-graph:
-    image: img/marca/ecdia-favicon-180.png
+    image: img/ecdia-og.png
+  twitter-card:
+    image: img/ecdia-og.png
+    card-style: summary_large_image
   page-navigation: false
+  announcement:
+    content: "**Seleção 2027: inscrições de 04/01 a 28/02/2027.** [Veja como se inscrever →](selecao.qmd)"
+    type: warning
+    icon: megaphone
+    dismissable: true
+    position: below-navbar
   navbar:
     logo: img/marca/ecdia-horizontal-negativo.svg
     logo-alt: "ECD | IA"
@@ -33,6 +43,8 @@ website:
         href: tcc.qmd
       - text: Seleção 2027
         href: selecao.qmd
+      - text: Dúvidas
+        href: duvidas.qmd
       - text: Contato
         href: contato.qmd
   page-footer:
@@ -42,7 +54,7 @@ website:
       Departamento de Estatística · Instituto de Matemática e Estatística · UFBA
     right: |
       [selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com) · (71) 3283-6300<br>
-      © 2027 ECD-IA · DEST/IME/UFBA
+      Informações conforme o Edital nº 01/2027 e o Projeto Pedagógico do Curso · © 2027 ECD-IA · DEST/IME/UFBA
 
 format:
   html:

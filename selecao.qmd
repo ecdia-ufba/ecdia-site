@@ -56,6 +56,21 @@ Envie para **[selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com)**, com o 
 :::
 :::
 
+## Documentos
+
+```{=html}
+<div class="downloads">
+  <a href="downloads/Edital_ECD-IA_2027.pdf"><span class="ext">PDF</span><span><b>Edital nº 01/2027</b> · processo seletivo, com todos os anexos</span></a>
+  <a href="downloads/ECD-IA_2027_Anexos_Edital.docx"><span class="ext">DOCX</span><span><b>Anexos para preencher</b> · ficha de cadastro, autodeclarações, termo financeiro e modelo de recurso</span></a>
+</div>
+```
+
+## Publicações do processo seletivo
+
+::: {.publicacoes}
+Os resultados, avisos e retificações serão publicados aqui, a partir da homologação das inscrições, prevista para 05/03/2027.
+:::
+
 ## Vagas
 
 São **60 vagas**, distribuídas conforme a política de ações afirmativas da UFBA:

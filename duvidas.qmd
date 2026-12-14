@@ -1,0 +1,88 @@
+---
+pagetitle: "Perguntas frequentes · ECD-IA · UFBA"
+---
+
+```{=html}
+<div class="page-head column-screen"><div class="wrap">
+  <div class="kicker">perguntas frequentes</div>
+  <h1>Dúvidas</h1>
+  <p>Respostas rápidas, com base no Edital nº 01/2027, no Projeto Pedagógico e no Regimento do curso. Em caso de divergência, vale o edital.</p>
+</div></div>
+<div class="wrap">
+
+<h2 class="faq-grupo">Sobre o curso</h2>
+
+<details class="faq"><summary>Preciso ter formação em Estatística ou Computação?</summary><div>
+<p>Não. O curso é aberto a portadores de diploma de graduação em <b>qualquer área</b>. Recomendam-se conhecimentos básicos de matemática, estatística e lógica de programação. Na seleção, a graduação em área aderente (Estatística, Computação, Matemática, Engenharias, Economia, Sistemas de Informação e afins) recebe pontuação maior no barema.</p>
+</div></details>
+
+<details class="faq"><summary>O curso é totalmente on-line?</summary><div>
+<p>O curso é a distância, no Moodle da UFBA, com aulas ao vivo por videoconferência e atividades assíncronas. Há momentos presenciais obrigatórios no IME/UFBA, em Salvador: a avaliação de cada disciplina ao final de cada quadrimestre e a defesa pública do TCC. As despesas de deslocamento e hospedagem são do aluno.</p>
+</div></details>
+
+<details class="faq"><summary>Quais são os horários das aulas? As aulas ficam gravadas?</summary><div>
+<p>As atividades síncronas acontecem às sextas-feiras, das 18h às 22h, e aos sábados, das 8h às 18h, com ajustes de calendário divulgados com antecedência. As sessões são gravadas e ficam disponíveis no ambiente virtual, mas a aprovação exige frequência mínima de <b>75%</b> nas atividades síncronas.</p>
+</div></details>
+
+<details class="faq"><summary>Moro fora da Bahia. Posso fazer o curso?</summary><div>
+<p>Sim. Como o curso é a distância, você pode acompanhar as aulas de qualquer lugar. Só precisa vir a Salvador para as avaliações presenciais ao final de cada quadrimestre e para a defesa do TCC.</p>
+</div></details>
+
+<details class="faq"><summary>Quanto tempo dura o curso?</summary><div>
+<p>São 360 horas em 12 disciplinas, distribuídas em três quadrimestres, com duração acadêmica prevista de 12 meses. O início das atividades está previsto para 01/04/2027. O TCC deve ser defendido até três semanas após o fim do terceiro quadrimestre.</p>
+</div></details>
+
+<details class="faq"><summary>Que software vou usar? Preciso de um computador potente?</summary><div>
+<p>As aulas práticas usam Python e R, com bibliotecas como pandas, scikit-learn, PyTorch e TensorFlow, em ambientes na nuvem como Google Colab e Jupyter. Não é preciso instalar software nem ter um computador potente: basta um computador com internet estável, câmera e microfone.</p>
+</div></details>
+
+<h2 class="faq-grupo">Inscrição e seleção</h2>
+
+<details class="faq"><summary>Como faço a inscrição?</summary><div>
+<p>Entre 04/01 e 28/02/2027, envie dois arquivos PDF para <a href="mailto:selecao.ecdia@gmail.com">selecao.ecdia@gmail.com</a>, com o assunto “INSCRIÇÃO ECD-IA 2027”: um com os documentos pessoais, os anexos preenchidos, a carta de intenções e o comprovante da taxa, e outro com os comprovantes do currículo. Veja a lista completa em <a href="selecao.html">Seleção 2027</a>.</p>
+</div></details>
+
+<details class="faq"><summary>Ainda não recebi o diploma. Posso me inscrever?</summary><div>
+<p>Sim. É aceita uma declaração ou certificado da instituição com a data prevista de colação de grau. Se for selecionado, você terá de apresentar o diploma ou o certificado de conclusão na matrícula.</p>
+</div></details>
+
+<details class="faq"><summary>Posso escrever a carta de intenções com a ajuda de IA generativa?</summary><div>
+<p>Não. O edital determina que a carta não deve ser redigida com IA generativa. Ela tem no máximo uma página e é avaliada pelo conteúdo: trajetória, motivação, disponibilidade e expectativas.</p>
+</div></details>
+
+<details class="faq"><summary>Vai ter prova ou entrevista?</summary><div>
+<p>Não há prova escrita. A Fase 1 é a análise do currículo, do histórico, dos comprovantes e da carta de intenções. Quem tiver nota 7,0 ou mais é aprovado diretamente. A entrevista por videoconferência (Fase 2) é para candidatos convocados com nota entre 5,0 e 6,9 ou em caso de dúvida documental.</p>
+</div></details>
+
+<details class="faq"><summary>Sou estrangeiro ou servidor técnico-administrativo da UFBA. Há vagas para mim?</summary><div>
+<p>Sim. Na ampla concorrência há ao menos uma vaga para pessoas estrangeiras e uma para TAEs da UFBA. Diplomas obtidos no exterior devem estar legalizados ou apostilados, com tradução quando não estiverem em português ou espanhol.</p>
+</div></details>
+
+<h2 class="faq-grupo">Custos e gratuidade</h2>
+
+<details class="faq"><summary>Quanto custa?</summary><div>
+<p>O valor total é de R$ 11.520,00, pago em 12 parcelas de R$ 960,00 ou à vista por R$ 10.368,00 (10% de desconto). A taxa de inscrição é de R$ 75,95.</p>
+</div></details>
+
+<details class="faq"><summary>Há vagas gratuitas ou isenção da taxa de inscrição?</summary><div>
+<p>Sim. Seis vagas são gratuitas (isenção total das mensalidades) para selecionados com renda familiar per capita de até 1 salário mínimo, comprovada pelo CadÚnico ou pelo cadastro da PROAE, com prioridade para os grupos de ações afirmativas. A isenção da taxa de inscrição vale para quem tem renda per capita de até 1,5 salário mínimo, cursou o ensino médio em escola pública (ou como bolsista integral) ou é servidor da UFBA. O pedido deve ser enviado até 25/01/2027.</p>
+</div></details>
+
+<details class="faq"><summary>E se a turma não abrir?</summary><div>
+<p>A turma só abre com no mínimo 30 matrículas. Se não abrir, os valores pagos são devolvidos integralmente.</p>
+</div></details>
+
+<details class="faq"><summary>Se eu desistir, deixo de pagar?</summary><div>
+<p>Não necessariamente. A obrigação financeira corresponde ao valor global do curso, e desistência, trancamento ou reprovação não reduzem esse valor, salvo previsão no termo financeiro. Quem desiste pode pedir certificação de extensão das disciplinas concluídas com aprovação.</p>
+</div></details>
+
+<h2 class="faq-grupo">Certificado</h2>
+
+<details class="faq"><summary>Que certificado vou receber?</summary><div>
+<p>O certificado de <b>Especialista em Ciência de Dados e Inteligência Artificial</b>, emitido pela UFBA, nos termos da Resolução CNE/CES nº 01/2018. Ele exige aprovação em todas as disciplinas e no TCC e o cumprimento das exigências administrativas e financeiras.</p>
+</div></details>
+
+<p style="margin-top:2rem">Não encontrou a resposta? Escreva para <a href="mailto:selecao.ecdia@gmail.com">selecao.ecdia@gmail.com</a>.</p>
+
+</div>
+```

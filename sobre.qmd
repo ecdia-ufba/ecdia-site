@@ -12,6 +12,22 @@ pagetitle: "Sobre o curso · ECD-IA · UFBA"
 
 ::: {.wrap}
 
+## Ficha do curso
+
+```{=html}
+<table class="ficha">
+<tr><th>Curso</th><td>Especialização em Ciência de Dados e Inteligência Artificial (pós-graduação lato sensu)</td></tr>
+<tr><th>Instituição</th><td>Departamento de Estatística · Instituto de Matemática e Estatística · UFBA</td></tr>
+<tr><th>Modalidade</th><td>A distância, com avaliações e defesa do TCC presenciais em Salvador</td></tr>
+<tr><th>Carga horária</th><td>360 horas · 12 disciplinas de 30 h · 3 quadrimestres · mais o TCC</td></tr>
+<tr><th>Aulas ao vivo</th><td>Sextas, 18h–22h, e sábados, 8h–18h (gravadas)</td></tr>
+<tr><th>Início e duração</th><td>Início previsto em 01/04/2027 · duração acadêmica de 12 meses</td></tr>
+<tr><th>Vagas</th><td>60, com reserva para ações afirmativas e 6 vagas gratuitas</td></tr>
+<tr><th>Investimento</th><td>12 × R$ 960,00 ou R$ 10.368,00 à vista</td></tr>
+<tr><th>Certificado</th><td>Especialista em Ciência de Dados e Inteligência Artificial · UFBA</td></tr>
+</table>
+```
+
 ::: {.duas}
 ::: {}
 ## Objetivo
@@ -98,6 +114,6 @@ O valor total do curso é de **R\$ 11.520,00**, pago em **12 parcelas mensais de
 
 ## Uma história desde 2018
 
-A ECD-IA dá continuidade à **Especialização em Ciência de Dados e Big Data (ECD)**, cujas duas primeiras turmas formaram profissionais em análise estatística, programação, aprendizado de máquina e processamento de dados em larga escala. Os TCCs dessas turmas trouxeram aplicações concretas em instituições como a Prefeitura de Salvador, a Fiocruz, o Detran-BA e a Coelba, e em empresas como Ford, Braskem, Suzano e Laboratório Sabin. Conheça os [trabalhos da primeira turma](tcc.qmd#trabalhos-das-turmas-anteriores).
+A ECD-IA dá continuidade à **Especialização em Ciência de Dados e Big Data (ECD)**, cujas duas primeiras turmas formaram profissionais em análise estatística, programação, aprendizado de máquina e processamento de dados em larga escala. Os TCCs dessas turmas trouxeram aplicações concretas em instituições como a Prefeitura de Salvador, a Fiocruz, o Detran-BA e a Coelba, e em empresas como Ford, Braskem, Suzano e Laboratório Sabin.
 
 :::

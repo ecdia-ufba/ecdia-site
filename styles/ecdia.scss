@@ -139,3 +139,55 @@ table.crono th { background: $navy !important; color: #fff !important; }
 #title-block-header, main > header { display: none; }
 .hero, .page-head { margin-top: 0 !important; }
 .docente .links { display: flex; flex-wrap: wrap; gap: .25rem .8rem; }
+.disc .doc a { color: $ardosia; text-decoration-color: rgba(29,111,184,.4); }
+.disc .doc a:hover { color: $azul; }
+
+/* modelos de TCC */
+.modelos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.1rem; margin: 1.2rem 0 1.5rem; }
+.modelo { background: #fff; border: 1px solid #DCE3EC; border-radius: .7rem; padding: 1.3rem; display: flex; flex-direction: column; gap: .55rem; }
+.modelo h3 { font-size: 1.12rem; margin: 0; }
+.modelo p { color: $ardosia; font-size: .95rem; margin: 0; flex: 1; }
+.modelo .btn-azul { align-self: flex-start; }
+.modelo-tag { font-family: $font-family-monospace; font-size: .78rem; color: $azul; }
+.modelo-links { font-size: .88rem; }
+
+/* perguntas frequentes */
+details.faq { border: 1px solid #DCE3EC; border-radius: .6rem; background: #fff; margin-bottom: .6rem; }
+details.faq summary { cursor: pointer; padding: .9rem 1.1rem; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; color: $azul; font-family: $font-family-monospace; font-size: 1.2rem; line-height: 1; }
+details.faq[open] summary::after { content: "−"; }
+details.faq[open] summary { border-bottom: 1px solid #DCE3EC; }
+details.faq > div { padding: .9rem 1.1rem; color: $ardosia; }
+details.faq > div p:last-child { margin-bottom: 0; }
+.faq-grupo { margin: 2rem 0 .8rem; font-size: 1.35rem; }
+
+/* passos */
+.passos { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem; margin-top: 1.5rem; counter-reset: passo; }
+.passo { border-top: 3px solid $azul; padding-top: .9rem; }
+.passo h3 { font-size: 1.05rem; margin: 0 0 .35rem; }
+.passo p { margin: 0; color: $ardosia; font-size: .95rem; }
+.passo::before { counter-increment: passo; content: "Passo " counter(passo); font-family: $font-family-monospace; font-size: .8rem; color: $azul; display: block; margin-bottom: .3rem; }
+
+/* ficha do curso */
+table.ficha { width: 100%; border-collapse: collapse; }
+table.ficha th, table.ficha td { padding: .65rem .8rem; border-bottom: 1px solid #DCE3EC; text-align: left; vertical-align: top; }
+table.ficha th { width: 30%; font-weight: 600; color: $navy; background: $nevoa; }
+
+/* faixa de chamada */
+.chamada { background: $azul; color: #fff; padding: 2.6rem 0; margin-top: 3rem; }
+.chamada h2 { color: #fff; margin: 0 0 .4rem; font-size: 1.7rem; border: 0; }
+.chamada p { color: rgba(255,255,255,.88); margin: 0; }
+.chamada .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+
+/* aviso de topo (inscrições) */
+#quarto-announcement { background: $ambar !important; color: $navy !important; border: 0; }
+#quarto-announcement .quarto-announcement-content, #quarto-announcement a { color: $navy !important; }
+#quarto-announcement .quarto-announcement-icon { color: $navy !important; }
+
+/* publicações da seleção */
+.publicacoes { border: 1px dashed #B8C4D3; border-radius: .6rem; padding: 1rem 1.2rem; color: $ardosia; }
+.fatos-wrap { position: relative; z-index: 5; }
+.hero.column-screen { z-index: 0 !important; }
+details.faq summary { color: $navy; }
+.cards + p { margin-top: 1.2rem; }
