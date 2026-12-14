@@ -34,4 +34,4 @@ Os botões "Abrir no Overleaf" da página TCC usam `https://www.overleaf.com/doc
 
 ## GitHub
 
-A Action em `.github/workflows/publicar.yml` renderiza o site a cada envio para `main`, guarda o pacote `site-ecdia-html` (para entregar à STI) e pode publicar uma pré-visualização no GitHub Pages: ligue em Settings › Pages › Source: GitHub Actions e crie a variável `PAGES_ENABLED` = `true` em Settings › Secrets and variables › Actions. Num repositório privado, o GitHub Pages exige um plano pago (GitHub Team, gratuito via GitHub Education) ou tornar o repositório público.
+A Action em `.github/workflows/publicar.yml` renderiza o site a cada envio para `main`, guarda o pacote `site-ecdia-html` (para entregar à STI) e publica a versão de revisão no GitHub Pages, em https://ecdia-ufba.github.io/ecdia-site/ (Settings › Pages › Source: GitHub Actions). Se o repositório voltar a ser privado, o GitHub Pages passa a exigir um plano pago.
