@@ -95,13 +95,14 @@ section.bloco h2 { font-size: 1.9rem; border: 0; margin-bottom: .6rem; }
 .disc .ementa { font-size: .95rem; margin: 0; }
 
 /* docentes */
-.docentes { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.1rem; }
+.docentes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap: 1.2rem; }
 .docente { background: #fff; border: 1px solid #DCE3EC; border-radius: .7rem; padding: 1.2rem; display: flex; gap: 1rem; align-items: flex-start; }
-.docente img, .docente .ini { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid $nevoa; }
+.docente img, .docente .ini { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid $nevoa; }
 .docente .ini { background: $navy; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1.3rem; }
 .docente h3 { font-size: 1.02rem; margin: 0 0 .15rem; }
 .docente .inst { font-family: $font-family-monospace; font-size: .78rem; color: $azul; }
-.docente .papel { font-size: .88rem; color: $ardosia; margin: .35rem 0; line-height: 1.35; }
+.docente .papel { font-size: .88rem; color: $azul; font-weight: 500; margin: .35rem 0 .5rem; line-height: 1.35; }
+.docente .bio { font-size: .9rem; color: $ardosia; line-height: 1.5; margin: 0 0 .6rem; }
 .docente a { font-size: .85rem; }
 .docente.coord { border-color: $ambar; border-width: 1.5px; }
 .selo { display: inline-block; background: $ambar; color: $navy; font-size: .72rem; font-weight: 600; padding: .1rem .5rem; border-radius: 1rem; margin-bottom: .3rem; }

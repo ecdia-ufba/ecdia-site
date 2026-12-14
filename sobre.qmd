@@ -36,7 +36,7 @@ Formar profissionais com capacidade técnica e analítica para compreender, dese
 
 ## Para quem é
 
-Portadores de diploma de graduação reconhecido pelo MEC, **em qualquer área do conhecimento**, com interesse acadêmico ou profissional em ciência de dados e IA. Recomendam-se conhecimentos básicos de matemática, estatística e lógica de programação, e acesso a computador com internet estável, câmera e microfone.
+Portadores de diploma de graduação reconhecido pelo MEC, em qualquer área do conhecimento, com interesse acadêmico ou profissional em ciência de dados e IA. Recomendam-se conhecimentos básicos de matemática, estatística e lógica de programação, e acesso a computador com internet estável, câmera e microfone.
 :::
 
 ::: {}
@@ -55,30 +55,30 @@ Portadores de diploma de graduação reconhecido pelo MEC, **em qualquer área d
 ::: {.cards}
 ::: {.card-e}
 ### Carga horária
-**360 horas** em 12 disciplinas de 30 h, distribuídas em três quadrimestres, mais o Trabalho de Conclusão de Curso.
+360 horas em 12 disciplinas de 30 h, distribuídas em três quadrimestres, mais o Trabalho de Conclusão de Curso.
 :::
 ::: {.card-e}
 ### Modalidade
-**A distância**, no Moodle institucional da UFBA, com aulas síncronas por videoconferência (gravadas) e atividades assíncronas.
+A distância, no Moodle institucional da UFBA, com aulas síncronas por videoconferência (gravadas) e atividades assíncronas.
 :::
 ::: {.card-e}
 ### Horários
-Sextas-feiras das **18h às 22h** e sábados das **8h às 18h**, permitindo conciliar o curso com o trabalho.
+Sextas-feiras das 18h às 22h e sábados das 8h às 18h, permitindo conciliar o curso com o trabalho.
 :::
 ::: {.card-e}
 ### Momentos presenciais
-Avaliação de cada disciplina ao final do quadrimestre e defesa pública do TCC, no **IME/UFBA, em Salvador**.
+Avaliação de cada disciplina ao final do quadrimestre e defesa pública do TCC, no IME/UFBA, em Salvador.
 :::
 :::
 
 ## Metodologia
 
-As disciplinas combinam aulas expositivas dialogadas com atividades práticas em laboratório virtual, usando ambientes em nuvem como Google Colab e Jupyter, sem necessidade de instalar software. A **Aprendizagem Baseada em Projetos** é o eixo integrador do curso: ao longo dos três quadrimestres, grupos de alunos desenvolvem projetos aplicados a problemas reais, preferencialmente de organizações públicas e privadas da Bahia e do Nordeste, que podem originar o TCC. Estudos de caso em saúde, mobilidade urbana, agronegócio, finanças e segurança pública e seminários temáticos completam a formação.
+As disciplinas combinam aulas expositivas dialogadas com atividades práticas em laboratório virtual, usando ambientes em nuvem como Google Colab e Jupyter, sem necessidade de instalar software. A Aprendizagem Baseada em Projetos é o eixo integrador do curso: ao longo dos três quadrimestres, grupos de alunos desenvolvem projetos aplicados a problemas reais, preferencialmente de organizações públicas e privadas da Bahia e do Nordeste, que podem originar o TCC. Estudos de caso em saúde, mobilidade urbana, agronegócio, finanças e segurança pública e seminários temáticos completam a formação.
 
 ## Avaliação e certificação
 
 ::: {.caixa}
-Em cada disciplina, a **avaliação presencial** ao final do quadrimestre vale no mínimo **60%** da nota, e as atividades no ambiente virtual valem até 40%. A aprovação exige média igual ou superior a **5,0** e frequência mínima de **75%** nas atividades síncronas. O certificado de **Especialista em Ciência de Dados e Inteligência Artificial** é emitido após aprovação em todas as disciplinas e no TCC.
+Em cada disciplina, a avaliação presencial ao final do quadrimestre vale no mínimo 60% da nota, e as atividades no ambiente virtual valem até 40%. A aprovação exige média igual ou superior a 5,0 e frequência mínima de 75% nas atividades síncronas. O certificado de Especialista em Ciência de Dados e Inteligência Artificial é emitido após aprovação em todas as disciplinas e no TCC.
 :::
 
 ## Orientação e normas do curso
@@ -106,14 +106,14 @@ O curso é regido pelo seu Regimento Interno, pela Resolução CAPEX/UFBA nº 01
 
 ## Investimento
 
-O valor total do curso é de **R\$ 11.520,00**, pago em **12 parcelas mensais de R\$ 960,00** ou **à vista por R\$ 10.368,00** (10% de desconto). Seis vagas são **gratuitas**, destinadas a selecionados com renda familiar per capita de até um salário mínimo. A taxa de inscrição é de R\$ 75,95, com possibilidade de isenção. Veja os detalhes na página [Seleção 2027](selecao.qmd).
+O valor total do curso é de R\$ 11.520,00, pago em 12 parcelas mensais de R\$ 960,00 ou à vista por R\$ 10.368,00 (10% de desconto). Seis vagas são gratuitas, destinadas a selecionados com renda familiar per capita de até um salário mínimo. A taxa de inscrição é de R\$ 75,95, com possibilidade de isenção. Veja os detalhes na página [Seleção 2027](selecao.qmd).
 
 ## Coordenação
 
-**Coordenador:** Prof. Dr. Jalmar Manuel Farfan Carrasco · **Vice-coordenador:** Prof. Dr. Paulo Jorge Canas Rodrigues
+Coordenador: Prof. Dr. Jalmar Manuel Farfan Carrasco · Vice-coordenador: Prof. Dr. Paulo Jorge Canas Rodrigues
 
 ## Uma história desde 2018
 
-A ECD-IA dá continuidade à **Especialização em Ciência de Dados e Big Data (ECD)**, cujas duas primeiras turmas formaram profissionais em análise estatística, programação, aprendizado de máquina e processamento de dados em larga escala. Os TCCs dessas turmas trouxeram aplicações concretas em instituições como a Prefeitura de Salvador, a Fiocruz, o Detran-BA e a Coelba, e em empresas como Ford, Braskem, Suzano e Laboratório Sabin.
+A ECD-IA dá continuidade à Especialização em Ciência de Dados e Big Data (ECD), cujas duas primeiras turmas formaram profissionais em análise estatística, programação, aprendizado de máquina e processamento de dados em larga escala. Os TCCs dessas turmas trouxeram aplicações concretas em instituições como a Prefeitura de Salvador, a Fiocruz, o Detran-BA e a Coelba, e em empresas como Ford, Braskem, Suzano e Laboratório Sabin.
 
 :::

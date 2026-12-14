@@ -35,8 +35,8 @@ Salvador – BA · CEP 40170-115
 
 ## Coordenação
 
-**Prof. Dr. Jalmar Manuel Farfan Carrasco** · coordenador<br>
-**Prof. Dr. Paulo Jorge Canas Rodrigues** · vice-coordenador
+Prof. Dr. Jalmar Manuel Farfan Carrasco · coordenador<br>
+Prof. Dr. Paulo Jorge Canas Rodrigues · vice-coordenador
 
 ```{=html}
 <div style="margin-top:2rem;border-radius:.7rem;overflow:hidden;border:1px solid #DCE3EC">

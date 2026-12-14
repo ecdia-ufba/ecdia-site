@@ -50,10 +50,10 @@ Use os modelos da ECD-IA, com a identidade visual do curso e as normas da ABNT. 
 ::: {}
 ## Como funciona
 
-- Elaborado **individualmente ou em dupla**, com orientador designado do corpo docente do curso (o orientador, ou pelo menos um entre orientador e coorientador, é docente da UFBA).
-- Formato de **monografia**, **relatório técnico** ou **artigo científico** (mínimo de 10 páginas).
-- **Defesa presencial e pública** no IME/UFBA, perante banca examinadora indicada pelo Colegiado.
-- Aprovação com nota mínima **5,0**.
+- Elaborado individualmente ou em dupla, com orientador designado do corpo docente do curso (o orientador, ou pelo menos um entre orientador e coorientador, é docente da UFBA).
+- Formato de monografia, relatório técnico ou artigo científico (mínimo de 10 páginas).
+- Defesa presencial e pública no IME/UFBA, perante banca examinadora indicada pelo Colegiado.
+- Aprovação com nota mínima 5,0.
 - Prazo máximo: três semanas após a conclusão do terceiro quadrimestre.
 :::
 

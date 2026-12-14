@@ -17,14 +17,14 @@ pagetitle: "Seleção 2027 · ECD-IA · UFBA"
 ::: {}
 ## Como se inscrever
 
-Envie para **[selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com)**, com o assunto **"INSCRIÇÃO ECD-IA 2027"**, dois arquivos PDF:
+Envie para [selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com), com o assunto "INSCRIÇÃO ECD-IA 2027", dois arquivos PDF:
 
 **1. Documentos para todos os candidatos**, nesta ordem: ficha de cadastro (Anexo I) e autodeclaração (Anexo II), carta de intenções, documento de identificação com foto e CPF, diploma de graduação (frente e verso), histórico escolar, currículo Lattes ou CV, quitação eleitoral, quitação militar (quando couber), comprovante da taxa de inscrição ou da isenção e, se for o caso, comprovantes da modalidade de vaga e do pedido de gratuidade.
 
 **2. Comprovantes do currículo**, na ordem em que aparecem no currículo, para pontuação no barema.
 
 ::: {.caixa .amb}
-**Taxa de inscrição: R\$ 75,95**, paga por GRU no [portal da SUPAC](https://supac.ufba.br) (CARE Aluno › Serviços Acadêmicos/Boletos › Boleto Bancário GRU). Há isenção para quem tem renda familiar per capita de até 1,5 salário mínimo, cursou o ensino médio em escola pública ou é servidor da UFBA: envie o pedido com o assunto "ISENÇÃO ECD-IA 2027" até 25/01/2027.
+Taxa de inscrição: R\$ 75,95, paga por GRU no [portal da SUPAC](https://supac.ufba.br) (CARE Aluno › Serviços Acadêmicos/Boletos › Boleto Bancário GRU). Há isenção para quem tem renda familiar per capita de até 1,5 salário mínimo, cursou o ensino médio em escola pública ou é servidor da UFBA: envie o pedido com o assunto "ISENÇÃO ECD-IA 2027" até 25/01/2027.
 :::
 :::
 
@@ -73,7 +73,7 @@ Os resultados, avisos e retificações serão publicados aqui, a partir da homol
 
 ## Vagas
 
-São **60 vagas**, distribuídas conforme a política de ações afirmativas da UFBA:
+São 60 vagas, distribuídas conforme a política de ações afirmativas da UFBA:
 
 | Grupo | Modalidade | Vagas |
 |:--|:--|--:|
@@ -83,14 +83,14 @@ São **60 vagas**, distribuídas conforme a política de ações afirmativas da 
 | 04 | Pessoas indígenas, quilombolas, trans e migrantes, refugiadas ou apátridas em situação de vulnerabilidade | 6 |
 | | **Total** | **60** |
 
-Além disso, **6 vagas são gratuitas** (isenção integral das mensalidades) para selecionados com renda familiar per capita de até 1 salário mínimo, com prioridade para os grupos 02, 03 e 04.
+Além disso, 6 vagas são gratuitas (isenção integral das mensalidades) para selecionados com renda familiar per capita de até 1 salário mínimo, com prioridade para os grupos 02, 03 e 04.
 
 ## Como é a seleção
 
 ::: {.cards}
 ::: {.card-e}
 ### Fase 1 · Análise documental
-Eliminatória e classificatória, nota de 0 a 10. Avalia formação acadêmica, formação complementar, experiência profissional e técnica, experiência acadêmica e a carta de intenções. Nota mínima: **5,0**. Com nota **7,0 ou mais**, o candidato é aprovado diretamente.
+Eliminatória e classificatória, nota de 0 a 10. Avalia formação acadêmica, formação complementar, experiência profissional e técnica, experiência acadêmica e a carta de intenções. Nota mínima: 5,0. Com nota 7,0 ou mais, o candidato é aprovado diretamente.
 :::
 ::: {.card-e}
 ### Fase 2 · Entrevista
@@ -98,16 +98,16 @@ Por videoconferência, para candidatos convocados com nota entre 5,0 e 6,9 (ou e
 :::
 ::: {.card-e}
 ### Carta de intenções
-No máximo **uma página**, abordando trajetória, motivação, disponibilidade e expectativas. É avaliada pelo conteúdo e **não deve ser redigida com IA generativa**.
+No máximo uma página, abordando trajetória, motivação, disponibilidade e expectativas. É avaliada pelo conteúdo e não deve ser redigida com IA generativa.
 :::
 :::
 
 ## Investimento
 
-**R\$ 11.520,00** no total, em **12 parcelas de R\$ 960,00** ou **à vista por R\$ 10.368,00** (10% de desconto). A turma só é aberta com no mínimo 30 matrículas; caso contrário, os valores pagos são devolvidos integralmente.
+R\$ 11.520,00 no total, em 12 parcelas de R\$ 960,00 ou à vista por R\$ 10.368,00 (10% de desconto). A turma só é aberta com no mínimo 30 matrículas; caso contrário, os valores pagos são devolvidos integralmente.
 
 ::: {.caixa}
-Este resumo não substitui o edital. Em caso de divergência, vale o **[Edital nº 01/2027](downloads/Edital_ECD-IA_2027.pdf)**. Os resultados de cada etapa serão publicados nesta página.
+Este resumo não substitui o edital. Em caso de divergência, vale o [Edital nº 01/2027](downloads/Edital_ECD-IA_2027.pdf). Os resultados de cada etapa serão publicados nesta página.
 :::
 
 :::

@@ -39,7 +39,7 @@ pagetitle: "ECD-IA · Especialização em Ciência de Dados e Inteligência Arti
 ## Uma especialização que acompanha a revolução da IA
 
 ::: {.lead}
-A **ECD-IA** é a terceira edição da especialização do Departamento de Estatística da UFBA, que formou duas turmas como *Especialização em Ciência de Dados e Big Data*. A nova edição mantém as bases estatísticas, computacionais e matemáticas e incorpora de forma estruturada o aprendizado profundo, os modelos de linguagem de grande porte, a IA generativa e as dimensões éticas e regulatórias da área.
+A ECD-IA é a terceira edição da especialização do Departamento de Estatística da UFBA, que formou duas turmas como *Especialização em Ciência de Dados e Big Data*. A nova edição mantém as bases estatísticas, computacionais e matemáticas e incorpora de forma estruturada o aprendizado profundo, os modelos de linguagem de grande porte, a IA generativa e as dimensões éticas e regulatórias da área.
 :::
 
 [Saiba mais sobre o curso →](sobre.qmd)
@@ -55,7 +55,7 @@ A **ECD-IA** é a terceira edição da especialização do Departamento de Estat
   <div class="kicker">por que a ECD-IA</div>
   <h2>O que torna o curso diferente</h2>
   <div class="cards">
-    <div class="card-e"><h3>Corpo docente de pesquisa</h3><p>Doutores do IME/UFBA com produção em estatística e aprendizado de máquina, e convidados da UFS, da UFRJ, da Fiocruz-Bahia e da PRODEB. <a href="docentes.html">Conheça o corpo docente</a>.</p></div>
+    <div class="card-e"><h3>Corpo docente de pesquisa</h3><p>Doutores da UFBA, da UFS, da UFRJ e da Fiocruz-Bahia, com pesquisa em estatística, computação e inteligência artificial, e um especialista da PRODEB com experiência em dados no setor público. <a href="docentes.html">Conheça o corpo docente</a>.</p></div>
     <div class="card-e"><h3>Estatística e IA, juntas</h3><p>Fundamentos estatísticos sólidos ao lado de deep learning, LLMs e IA generativa, com visão crítica sobre limites, ética e regulação.</p></div>
     <div class="card-e"><h3>Projetos com problemas reais</h3><p>Uma disciplina de projeto em cada quadrimestre, com casos de organizações da Bahia e do Nordeste, que conduzem ao TCC.</p></div>
     <div class="card-e"><h3>A distância, com aulas ao vivo</h3><p>Aulas síncronas gravadas às sextas à noite e aos sábados, para conciliar com o trabalho. Só as avaliações e a defesa do TCC são presenciais.</p></div>
@@ -98,8 +98,8 @@ A **ECD-IA** é a terceira edição da especialização do Departamento de Estat
   <div>
     <div class="kicker">formato</div>
     <h2>Pensado para quem trabalha</h2>
-    <p>As aulas síncronas acontecem às <b>sextas-feiras, das 18h às 22h</b>, e aos <b>sábados, das 8h às 18h</b>, pelo Moodle da UFBA e por videoconferência, com gravação disponível.</p>
-    <p>Os únicos momentos presenciais são as <b>avaliações ao final de cada quadrimestre</b> e a <b>defesa pública do TCC</b>, no IME/UFBA, em Salvador.</p>
+    <p>As aulas síncronas acontecem às sextas-feiras, das 18h às 22h, e aos sábados, das 8h às 18h, pelo Moodle da UFBA e por videoconferência, com gravação disponível.</p>
+    <p>Os únicos momentos presenciais são as avaliações ao final de cada quadrimestre e a defesa pública do TCC, no IME/UFBA, em Salvador.</p>
     <p>O curso é aberto a portadores de diploma de graduação em qualquer área, com conhecimentos básicos de matemática, estatística e lógica de programação.</p>
   </div>
 </div>

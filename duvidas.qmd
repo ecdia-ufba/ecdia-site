@@ -13,7 +13,7 @@ pagetitle: "Perguntas frequentes · ECD-IA · UFBA"
 <h2 class="faq-grupo">Sobre o curso</h2>
 
 <details class="faq"><summary>Preciso ter formação em Estatística ou Computação?</summary><div>
-<p>Não. O curso é aberto a portadores de diploma de graduação em <b>qualquer área</b>. Recomendam-se conhecimentos básicos de matemática, estatística e lógica de programação. Na seleção, a graduação em área aderente (Estatística, Computação, Matemática, Engenharias, Economia, Sistemas de Informação e afins) recebe pontuação maior no barema.</p>
+<p>Não. O curso é aberto a portadores de diploma de graduação em qualquer área. Recomendam-se conhecimentos básicos de matemática, estatística e lógica de programação. Na seleção, a graduação em área aderente (Estatística, Computação, Matemática, Engenharias, Economia, Sistemas de Informação e afins) recebe pontuação maior no barema.</p>
 </div></details>
 
 <details class="faq"><summary>O curso é totalmente on-line?</summary><div>
@@ -21,7 +21,7 @@ pagetitle: "Perguntas frequentes · ECD-IA · UFBA"
 </div></details>
 
 <details class="faq"><summary>Quais são os horários das aulas? As aulas ficam gravadas?</summary><div>
-<p>As atividades síncronas acontecem às sextas-feiras, das 18h às 22h, e aos sábados, das 8h às 18h, com ajustes de calendário divulgados com antecedência. As sessões são gravadas e ficam disponíveis no ambiente virtual, mas a aprovação exige frequência mínima de <b>75%</b> nas atividades síncronas.</p>
+<p>As atividades síncronas acontecem às sextas-feiras, das 18h às 22h, e aos sábados, das 8h às 18h, com ajustes de calendário divulgados com antecedência. As sessões são gravadas e ficam disponíveis no ambiente virtual, mas a aprovação exige frequência mínima de 75% nas atividades síncronas.</p>
 </div></details>
 
 <details class="faq"><summary>Moro fora da Bahia. Posso fazer o curso?</summary><div>
@@ -79,7 +79,7 @@ pagetitle: "Perguntas frequentes · ECD-IA · UFBA"
 <h2 class="faq-grupo">Certificado</h2>
 
 <details class="faq"><summary>Que certificado vou receber?</summary><div>
-<p>O certificado de <b>Especialista em Ciência de Dados e Inteligência Artificial</b>, emitido pela UFBA, nos termos da Resolução CNE/CES nº 01/2018. Ele exige aprovação em todas as disciplinas e no TCC e o cumprimento das exigências administrativas e financeiras.</p>
+<p>O certificado de Especialista em Ciência de Dados e Inteligência Artificial, emitido pela UFBA, nos termos da Resolução CNE/CES nº 01/2018. Ele exige aprovação em todas as disciplinas e no TCC e o cumprimento das exigências administrativas e financeiras.</p>
 </div></details>
 
 <p style="margin-top:2rem">Não encontrou a resposta? Escreva para <a href="mailto:selecao.ecdia@gmail.com">selecao.ecdia@gmail.com</a>.</p>
