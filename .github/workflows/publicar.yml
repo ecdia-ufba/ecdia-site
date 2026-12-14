@@ -29,7 +29,6 @@ jobs:
           path: _site/
 
   # Publica no GitHub Pages (Settings › Pages › Source: GitHub Actions)
-  # depois de ligar o GitHub Pages (Settings › Pages › Source: GitHub Actions).
   pages:
     needs: render
     runs-on: ubuntu-latest
