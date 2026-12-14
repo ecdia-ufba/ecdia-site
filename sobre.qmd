@@ -65,6 +65,29 @@ As disciplinas combinam aulas expositivas dialogadas com atividades práticas em
 Em cada disciplina, a **avaliação presencial** ao final do quadrimestre vale no mínimo **60%** da nota, e as atividades no ambiente virtual valem até 40%. A aprovação exige média igual ou superior a **5,0** e frequência mínima de **75%** nas atividades síncronas. O certificado de **Especialista em Ciência de Dados e Inteligência Artificial** é emitido após aprovação em todas as disciplinas e no TCC.
 :::
 
+## Orientação e normas do curso
+
+::: {.cards}
+::: {.card-e}
+### Orientação
+Cada aluno tem um orientador designado. O orientador, ou pelo menos um entre orientador e coorientador, integra o corpo docente da UFBA. O tema do TCC é definido em comum acordo com o orientador.
+:::
+::: {.card-e}
+### Frequência e aprovação
+Frequência mínima de 75% nas atividades síncronas e média mínima de 5,0 em cada disciplina. Em caso de reprovação, há uma avaliação substitutiva no mesmo quadrimestre, mediante taxa.
+:::
+::: {.card-e}
+### Desligamento
+É desligado do curso quem for reprovado em duas disciplinas, ou duas vezes na mesma disciplina, ou não concluir as exigências acadêmicas dentro da vigência do curso.
+:::
+::: {.card-e}
+### Aproveitamento e trancamento
+Não há aproveitamento de disciplinas nem dispensa com base em estudos de graduação. O trancamento depende de aprovação do Colegiado e não garante reposição de disciplinas já ofertadas nem afasta as obrigações financeiras.
+:::
+:::
+
+O curso é regido pelo seu Regimento Interno, pela Resolução CAPEX/UFBA nº 01/2021 e pelas normas da UFBA, e é coordenado por um Colegiado próprio.
+
 ## Investimento
 
 O valor total do curso é de **R\$ 11.520,00**, pago em **12 parcelas mensais de R\$ 960,00** ou **à vista por R\$ 10.368,00** (10% de desconto). Seis vagas são **gratuitas**, destinadas a selecionados com renda familiar per capita de até um salário mínimo. A taxa de inscrição é de R\$ 75,95, com possibilidade de isenção. Veja os detalhes na página [Seleção 2027](selecao.qmd).

@@ -95,7 +95,7 @@ section.bloco h2 { font-size: 1.9rem; border: 0; margin-bottom: .6rem; }
 .disc .ementa { font-size: .95rem; margin: 0; }
 
 /* docentes */
-.docentes { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.1rem; }
+.docentes { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.1rem; }
 .docente { background: #fff; border: 1px solid #DCE3EC; border-radius: .7rem; padding: 1.2rem; display: flex; gap: 1rem; align-items: flex-start; }
 .docente img, .docente .ini { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid $nevoa; }
 .docente .ini { background: $navy; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1.3rem; }
@@ -138,3 +138,4 @@ table.crono th { background: $navy !important; color: #fff !important; }
 .page-columns > .wrap, .wrap { grid-column: screen-start / screen-end !important; justify-self: center; width: 100%; max-width: 1120px; }
 #title-block-header, main > header { display: none; }
 .hero, .page-head { margin-top: 0 !important; }
+.docente .links { display: flex; flex-wrap: wrap; gap: .25rem .8rem; }
