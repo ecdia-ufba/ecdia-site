@@ -28,7 +28,10 @@ jobs:
         with:
           path: _site/
 
+  # Ative criando a variável PAGES_ENABLED=true (Settings › Secrets and variables › Actions › Variables)
+  # depois de ligar o GitHub Pages (Settings › Pages › Source: GitHub Actions).
   pages:
+    if: vars.PAGES_ENABLED == 'true'
     needs: render
     runs-on: ubuntu-latest
     environment:

@@ -27,4 +27,4 @@ O conteúdo de `_site/` é o que vai para o servidor (ecdia.ufba.br). A imagem d
 
 ## GitHub
 
-A Action em `.github/workflows/publicar.yml` renderiza o site a cada envio para `main`, guarda o pacote `site-ecdia-html` (para entregar à STI) e publica uma pré-visualização no GitHub Pages (ative em Settings › Pages › Source: GitHub Actions).
+A Action em `.github/workflows/publicar.yml` renderiza o site a cada envio para `main`, guarda o pacote `site-ecdia-html` (para entregar à STI) e pode publicar uma pré-visualização no GitHub Pages: ligue em Settings › Pages › Source: GitHub Actions e crie a variável `PAGES_ENABLED` = `true` em Settings › Secrets and variables › Actions. Num repositório privado, o GitHub Pages exige um plano pago (GitHub Team, gratuito via GitHub Education) ou tornar o repositório público.
