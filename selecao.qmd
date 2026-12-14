@@ -1,0 +1,98 @@
+---
+pagetitle: "Seleção 2027 · ECD-IA · UFBA"
+---
+
+```{=html}
+<div class="page-head column-screen"><div class="wrap">
+  <div class="kicker">edital nº 01/2027</div>
+  <h1>Seleção 2027</h1>
+  <p>Inscrições de 04/01 a 28/02/2027, exclusivamente por e-mail. Leia o edital completo antes de se inscrever.</p>
+  <p style="margin-top:1.4rem"><a class="btn-ambar" href="downloads/Edital_ECD-IA_2027.pdf">Baixar o edital (PDF)</a></p>
+</div></div>
+```
+
+::: {.wrap}
+
+::: {.duas}
+::: {}
+## Como se inscrever
+
+Envie para **[selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com)**, com o assunto **"INSCRIÇÃO ECD-IA 2027"**, dois arquivos PDF:
+
+**1. Documentos para todos os candidatos**, nesta ordem: ficha de cadastro (Anexo I) e autodeclaração (Anexo II), carta de intenções, documento de identificação com foto e CPF, diploma de graduação (frente e verso), histórico escolar, currículo Lattes ou CV, quitação eleitoral, quitação militar (quando couber), comprovante da taxa de inscrição ou da isenção e, se for o caso, comprovantes da modalidade de vaga e do pedido de gratuidade.
+
+**2. Comprovantes do currículo**, na ordem em que aparecem no currículo, para pontuação no barema.
+
+::: {.caixa .amb}
+**Taxa de inscrição: R\$ 75,95**, paga por GRU no [portal da SUPAC](https://supac.ufba.br) (CARE Aluno › Serviços Acadêmicos/Boletos › Boleto Bancário GRU). Há isenção para quem tem renda familiar per capita de até 1,5 salário mínimo, cursou o ensino médio em escola pública ou é servidor da UFBA: envie o pedido com o assunto "ISENÇÃO ECD-IA 2027" até 25/01/2027.
+:::
+:::
+
+::: {}
+## Cronograma
+
+```{=html}
+<table class="crono">
+<tr><th>Data</th><th>Etapa</th></tr>
+<tr><td>04/01/2027</td><td>Publicação do edital</td></tr>
+<tr><td>04/01 a 25/01</td><td>Solicitação de isenção da taxa de inscrição</td></tr>
+<tr><td>29/01</td><td>Resultado dos pedidos de isenção</td></tr>
+<tr class="dest"><td>04/01 a 28/02</td><td>Período de inscrição</td></tr>
+<tr><td>05/03</td><td>Homologação das inscrições</td></tr>
+<tr><td>06 e 07/03</td><td>Recurso contra a homologação</td></tr>
+<tr><td>08/03</td><td>Resultado dos recursos</td></tr>
+<tr><td>12/03</td><td>Resultado preliminar da Fase 1</td></tr>
+<tr><td>13 e 14/03</td><td>Recurso contra o resultado da Fase 1</td></tr>
+<tr><td>15/03</td><td>Resultado dos recursos e convocação para entrevistas</td></tr>
+<tr><td>16 e 17/03</td><td>Entrevistas (Fase 2)</td></tr>
+<tr><td>18/03</td><td>Resultado preliminar da seleção</td></tr>
+<tr><td>19 e 20/03</td><td>Recurso contra o resultado preliminar</td></tr>
+<tr><td>22/03</td><td>Resultado final e convocação para heteroidentificação</td></tr>
+<tr><td>23 e 24/03</td><td>Heteroidentificação</td></tr>
+<tr class="dest"><td>25/03 a 31/03</td><td>Matrícula</td></tr>
+<tr><td>01/04/2027</td><td>Início previsto das atividades</td></tr>
+</table>
+```
+:::
+:::
+
+## Vagas
+
+São **60 vagas**, distribuídas conforme a política de ações afirmativas da UFBA:
+
+| Grupo | Modalidade | Vagas |
+|:--|:--|--:|
+| 01 | Ampla concorrência (incluindo ao menos 1 vaga para pessoas estrangeiras e 1 para TAEs da UFBA) | 30 |
+| 02 | Pessoas negras (pretas e pardas) | 18 |
+| 03 | Pessoas com deficiência | 6 |
+| 04 | Pessoas indígenas, quilombolas, trans e migrantes, refugiadas ou apátridas em situação de vulnerabilidade | 6 |
+| | **Total** | **60** |
+
+Além disso, **6 vagas são gratuitas** (isenção integral das mensalidades) para selecionados com renda familiar per capita de até 1 salário mínimo, com prioridade para os grupos 02, 03 e 04.
+
+## Como é a seleção
+
+::: {.cards}
+::: {.card-e}
+### Fase 1 · Análise documental
+Eliminatória e classificatória, nota de 0 a 10. Avalia formação acadêmica, formação complementar, experiência profissional e técnica, experiência acadêmica e a carta de intenções. Nota mínima: **5,0**. Com nota **7,0 ou mais**, o candidato é aprovado diretamente.
+:::
+::: {.card-e}
+### Fase 2 · Entrevista
+Por videoconferência, para candidatos convocados com nota entre 5,0 e 6,9 (ou em caso de dúvida documental). A nota final combina 70% da análise documental e 30% da entrevista.
+:::
+::: {.card-e}
+### Carta de intenções
+No máximo **uma página**, abordando trajetória, motivação, disponibilidade e expectativas. É avaliada pelo conteúdo e **não deve ser redigida com IA generativa**.
+:::
+:::
+
+## Investimento
+
+**R\$ 11.520,00** no total, em **12 parcelas de R\$ 960,00** ou **à vista por R\$ 10.368,00** (10% de desconto). A turma só é aberta com no mínimo 30 matrículas; caso contrário, os valores pagos são devolvidos integralmente.
+
+::: {.caixa}
+Este resumo não substitui o edital. Em caso de divergência, vale o **[Edital nº 01/2027](downloads/Edital_ECD-IA_2027.pdf)**. Os resultados de cada etapa serão publicados nesta página.
+:::
+
+:::

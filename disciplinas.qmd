@@ -1,0 +1,31 @@
+---
+pagetitle: "Disciplinas · ECD-IA · UFBA"
+---
+
+```{=html}
+<div class="page-head column-screen"><div class="wrap">
+  <div class="kicker">matriz curricular</div>
+  <h1>Disciplinas</h1>
+  <p>Doze disciplinas de 30 horas, dos fundamentos estatísticos e computacionais à IA generativa, com três disciplinas de projeto que conduzem ao TCC.</p>
+</div></div>
+<div class="wrap">
+<div class="quad"><div class="quad-titulo"><h2>Período 2027.1</h2><span>6 disciplinas · 180 h</span></div>
+<div class="disc"><div class="disc-head"><h3>Fundamentos Estatísticos para Ciência de Dados e Inteligência Artificial</h3><span class="meta">01 · 30 h</span></div><p class="doc">Rodrigo de Souza Bulhões</p><p class="ementa">Introdução à Estatística. Análise exploratória de dados. Inferência estatística. Introdução ao modelo de regressão linear simples. Aplicações no software R.</p></div>
+<div class="disc"><div class="disc-head"><h3>Python para Ciência de Dados e Inteligência Artificial</h3><span class="meta">02 · 30 h</span></div><p class="doc">Allan Robert da Silva</p><p class="ementa">Estruturas básicas do Python: objetos e seus módulos. Manipulação de listas e memória. Funções, estruturas de repetição e de condição. Manipulação de dados e medidas descritivas com NumPy e Pandas. Visualização de dados com Matplotlib e Seaborn.</p></div>
+<div class="disc"><div class="disc-head"><h3>Banco de Dados</h3><span class="meta">03 · 30 h</span></div><p class="doc">Crysttian Arantes Paixão</p><p class="ementa">Fundamentos de bancos de dados. Bancos de dados relacionais (SQL). Bancos de dados NoSQL. Integração e aplicações. Prática e projetos.</p></div>
+<div class="disc"><div class="disc-head"><h3>Aprendizado de Máquina</h3><span class="meta">04 · 30 h</span></div><p class="doc">Jalmar Manuel Farfan Carrasco</p><p class="ementa">Aprendizado supervisionado e não supervisionado. Algoritmos clássicos e modernos de classificação e regressão. Métodos de ensemble: Random Forest e Gradient Boosting. Avaliação, seleção e diagnóstico de modelos. Agrupamento e redução de dimensionalidade. Interpretabilidade. Pipelines completos de modelagem aplicados a problemas reais.</p></div>
+<div class="disc"><div class="disc-head"><h3>Engenharia de Dados</h3><span class="meta">05 · 30 h</span></div><p class="doc">Juracy Araújo de Almeida Junior</p><p class="ementa">Projeto e implementação de pipelines de dados modernos, com arquitetura em camadas, processamento distribuído e orquestração.</p></div>
+<div class="disc"><div class="disc-head"><h3>Projeto em Ciência de Dados e Inteligência Artificial 1</h3><span class="meta">06 · 30 h</span></div><p class="doc">Paulo Henrique Ferreira da Silva</p><p class="ementa">Metodologia da pesquisa científica aplicada à Ciência de Dados e IA. Definição de problemas, revisão bibliográfica, planejamento experimental. Reprodutibilidade e comunicação científica. Escrita acadêmica, normas ABNT, Word, LaTeX e Overleaf. Elaboração preliminar da proposta de TCC.</p></div>
+</div>
+<div class="quad"><div class="quad-titulo"><h2>Período 2027.2</h2><span>6 disciplinas · 180 h</span></div>
+<div class="disc"><div class="disc-head"><h3>Deep Learning e Redes Neurais</h3><span class="meta">07 · 30 h</span></div><p class="doc">Luciano Rebouças de Oliveira</p><p class="ementa">Redes neurais artificiais, perceptron multicamadas e retropropagação. Otimização (SGD, Adam, RMSProp) e regularização. Redes convolucionais (LeNet a EfficientNet). RNNs, LSTM e GRU. Atenção e arquitetura Transformer. Aprendizado por transferência. Introdução a LLMs e modelos de visão-linguagem. Implementação em Python.</p></div>
+<div class="disc"><div class="disc-head"><h3>Visualização de Dados e Visão Computacional</h3><span class="meta">08 · 30 h</span></div><p class="doc">Hugo Tremonte de Carvalho e Luciano Rebouças de Oliveira</p><p class="ementa">Técnicas e tipos de visualização. Relatórios dinâmicos e dashboards. Padrões em imagens, features, classificadores supervisionados e detectores de objetos. Deep learning e transfer learning para visão. Avaliação de desempenho.</p></div>
+<div class="disc"><div class="disc-head"><h3>Projeto em Ciência de Dados e Inteligência Artificial 2</h3><span class="meta">09 · 30 h</span></div><p class="doc">Corpo docente do curso</p><p class="ementa">Desenvolvimento orientado do projeto aplicado, integrando os conteúdos das disciplinas na análise de um problema real ou realístico.</p></div>
+<div class="disc"><div class="disc-head"><h3>Modelos de Linguagem de Grande Porte e Inteligência Artificial Generativa</h3><span class="meta">10 · 30 h</span></div><p class="doc">Paulo Jorge Canas Rodrigues</p><p class="ementa">Fundamentos estatísticos e computacionais dos LLMs. Do n-grama aos Transformers: embeddings, redes recorrentes e atenção. Arquiteturas modernas, pré-treinamento e fine-tuning.</p></div>
+<div class="disc"><div class="disc-head"><h3>Tópicos Especiais em Inteligência Artificial Aplicada</h3><span class="meta">11 · 30 h</span></div><p class="doc">Ricardo Ferreira da Rocha</p><p class="ementa">Temas atuais e relevantes em Ciência de Dados e IA, escolhidos pelo docente para complementar a formação, com abordagem teórico-prática.</p></div>
+<div class="disc"><div class="disc-head"><h3>Projeto em Ciência de Dados e Inteligência Artificial 3</h3><span class="meta">12 · 30 h</span></div><p class="doc">Corpo docente do curso</p><p class="ementa">Consolidação do projeto aplicado e preparação do Trabalho de Conclusão de Curso.</p></div>
+</div><div class="caixa">
+<p>As ementas completas, com conteúdo programático e bibliografia, constam do Projeto Pedagógico do Curso. A distribuição das disciplinas pelos quadrimestres e o calendário de aulas serão divulgados aos matriculados antes do início das atividades.</p>
+</div>
+</div>
+```

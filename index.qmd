@@ -1,0 +1,92 @@
+---
+pagetitle: "ECD-IA · Especialização em Ciência de Dados e Inteligência Artificial · UFBA"
+---
+
+```{=html}
+<div class="hero column-screen">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="aviso">Inscrições abertas de <b>04/01</b> a <b>28/02/2027</b></div>
+      <div class="kicker">especialização · lato sensu · a distância</div>
+      <h1>Ciência de Dados e <span class="amb">Inteligência Artificial</span></h1>
+      <p>Da estatística aos modelos de linguagem: uma formação sólida e aplicada, com o corpo docente do Instituto de Matemática e Estatística da UFBA.</p>
+      <p style="margin-top:1.8rem">
+        <a class="btn-ambar" href="selecao.html">Como se inscrever</a>
+        <a class="btn-linha" href="disciplinas.html">Ver as disciplinas</a>
+      </p>
+    </div>
+    <div class="hero-art"><img src="img/marca/ecdia-simbolo-negativo.svg" alt=""></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="fatos">
+    <div class="fato"><div class="n">360 h</div><div class="t">de carga horária, mais o TCC</div></div>
+    <div class="fato"><div class="n">12</div><div class="t">disciplinas de 30 h</div></div>
+    <div class="fato"><div class="n">EAD</div><div class="t">aulas ao vivo sexta à noite e sábado</div></div>
+    <div class="fato"><div class="n">60</div><div class="t">vagas, 6 delas gratuitas</div></div>
+    <div class="fato"><div class="n amb">abr/27</div><div class="t">início previsto das atividades</div></div>
+  </div>
+</div>
+```
+
+::: {.wrap}
+```{=html}
+<section class="bloco">
+<div class="kicker">3ª edição</div>
+```
+
+## Uma especialização que acompanha a revolução da IA
+
+::: {.lead}
+A **ECD-IA** é a terceira edição da especialização do Departamento de Estatística da UFBA, que formou duas turmas como *Especialização em Ciência de Dados e Big Data*. A nova edição mantém as bases estatísticas, computacionais e matemáticas e incorpora de forma estruturada o aprendizado profundo, os modelos de linguagem de grande porte, a IA generativa e as dimensões éticas e regulatórias da área.
+:::
+
+[Saiba mais sobre o curso →](sobre.qmd)
+
+```{=html}
+</section>
+```
+:::
+
+```{=html}
+<section class="bloco nevoa column-screen">
+<div class="wrap">
+  <div class="kicker">o que você vai aprender</div>
+  <h2>Dos fundamentos às aplicações</h2>
+  <div class="cards">
+    <div class="card-e"><div class="ico">01</div><h3>Fundamentos</h3><p>Estatística, Python e bancos de dados SQL e NoSQL, a base para qualquer projeto de dados.</p></div>
+    <div class="card-e"><div class="ico">02</div><h3>Aprendizado de máquina</h3><p>Modelos supervisionados e não supervisionados, ensembles, avaliação e interpretabilidade.</p></div>
+    <div class="card-e"><div class="ico">03</div><h3>Deep learning e visão</h3><p>Redes neurais, CNNs, Transformers e visão computacional com Python.</p></div>
+    <div class="card-e"><div class="ico">04</div><h3>LLMs e IA generativa</h3><p>Dos embeddings aos Transformers: pré-treinamento, fine-tuning e aplicações.</p></div>
+    <div class="card-e"><div class="ico">05</div><h3>Engenharia de dados</h3><p>Pipelines modernos, arquitetura em camadas, processamento distribuído e orquestração.</p></div>
+    <div class="card-e"><div class="ico">06</div><h3>Projetos aplicados</h3><p>Aprendizagem baseada em projetos com problemas reais de organizações da Bahia e do Nordeste.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="bloco">
+<div class="wrap duas">
+  <div>
+    <div class="kicker">seleção 2027</div>
+    <h2>Datas principais</h2>
+    <table class="crono">
+      <tr><td>04/01–25/01</td><td>Pedido de isenção da taxa de inscrição</td></tr>
+      <tr class="dest"><td>04/01–28/02</td><td>Período de inscrição</td></tr>
+      <tr><td>12/03</td><td>Resultado preliminar da Fase 1</td></tr>
+      <tr><td>22/03</td><td>Resultado final</td></tr>
+      <tr><td>25/03–31/03</td><td>Matrícula</td></tr>
+      <tr><td>01/04</td><td>Início previsto das atividades</td></tr>
+    </table>
+    <p style="margin-top:1rem"><a href="selecao.html">Cronograma completo e edital →</a></p>
+  </div>
+  <div>
+    <div class="kicker">formato</div>
+    <h2>Pensado para quem trabalha</h2>
+    <p>As aulas síncronas acontecem às <b>sextas-feiras, das 18h às 22h</b>, e aos <b>sábados, das 8h às 18h</b>, pelo Moodle da UFBA e por videoconferência, com gravação disponível.</p>
+    <p>Os únicos momentos presenciais são as <b>avaliações ao final de cada quadrimestre</b> e a <b>defesa pública do TCC</b>, no IME/UFBA, em Salvador.</p>
+    <p>O curso é aberto a portadores de diploma de graduação em qualquer área, com conhecimentos básicos de matemática, estatística e lógica de programação.</p>
+  </div>
+</div>
+</section>
+```

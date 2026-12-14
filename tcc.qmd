@@ -1,0 +1,76 @@
+---
+pagetitle: "TCC · ECD-IA · UFBA"
+---
+
+```{=html}
+<div class="page-head column-screen"><div class="wrap">
+  <div class="kicker">trabalho de conclusão de curso</div>
+  <h1>TCC</h1>
+  <p>O TCC é o momento de aplicar, de forma integrada e autônoma, o que se aprendeu no curso a um problema real ou relevante de Ciência de Dados e IA.</p>
+</div></div>
+```
+
+::: {.wrap}
+
+::: {.duas}
+::: {}
+## Como funciona
+
+- Elaborado **individualmente ou em dupla**, sob orientação de um docente do quadro permanente do curso.
+- Formato de **monografia**, **relatório técnico** ou **artigo científico** (mínimo de 10 páginas).
+- **Defesa presencial e pública** no IME/UFBA, perante banca examinadora.
+- Aprovação com nota mínima **5,0**.
+- Prazo máximo: três semanas após a conclusão do terceiro quadrimestre (data limite prevista: **30/06/2028**).
+
+As três disciplinas de *Projeto em Ciência de Dados e IA* acompanham a construção do trabalho desde a proposta inicial.
+:::
+
+::: {}
+## Modelos de documento
+
+Use os modelos oficiais da ECD-IA, com a identidade visual do curso e as normas ABNT.
+
+```{=html}
+<div class="downloads">
+  <a href="downloads/ECD-IA_template_TCC_LaTeX.zip"><span class="ext">ZIP</span><span><b>Modelo LaTeX</b> · monografia e artigo (abnTeX2, compatível com Overleaf)</span></a>
+  <a href="downloads/ECD-IA_modelo_TCC_Word.docx"><span class="ext">DOCX</span><span><b>Modelo Word</b> · monografia segundo a ABNT</span></a>
+</div>
+```
+
+Primeira vez com LaTeX? O [Overleaf](https://www.overleaf.com) permite editar online, sem instalar nada: basta enviar o arquivo .zip como novo projeto.
+:::
+:::
+
+## Trabalhos das turmas anteriores
+
+Alguns dos TCCs defendidos pela primeira turma da Especialização em Ciência de Dados e Big Data (2019):
+
+```{=html}
+<ul class="lista-tcc">
+<li><b>Adalberto Nuno Souza da Conceição</b>. Técnica de visualização de dados aplicada em planilhas em uma empresa de automação bancaria.</li>
+<li><b>Adriana Ferreira Lacerda</b>. Data Warehouse e Data Mining, Extraindo Conhecimento de dados Públicos Federais.</li>
+<li><b>Alã de Cerqueira Damasceno</b>. Object tracking aplicado em contagem de pessoas.</li>
+<li><b>Alex Sandro Brandão Almeida</b>. DAT – Um dashboard de ativos de TI.</li>
+<li><b>Andre Gama Rebouças</b>. Aplicação de modelos de redes neurais com retroalimentação para previsão do índice de produção industrial no Brasil.</li>
+<li><b>Bruno Almeida de Carvalho</b>. Técnicas de Machine Learning aplicadas a predição da quantidade de leitos hospitalares nos municípios do Brasil.</li>
+<li><b>Ednai Batista Alves</b>. Aplicações dos métodos de classificação da causa da mortalidade de empregados de uma companhia hidrelétrica brasileira no período de 1985 a 2011.</li>
+<li><b>Elian Conceição Luz</b>. Engenharia de features linguísticas para classificação de triplas relacionais em Galego, Português e Espanhol.</li>
+<li><b>Fabio Roberto dos Anjos Santos</b>. Governança de dados em instituições de ensino superior apoiado por um data Warehouse para estudo do planejamento de turmas.</li>
+<li><b>George Dantas Cardozo</b>. Minerando as Interações de Características em Smart-Homes.</li>
+<li><b>Gustavo Loula Castro Nunes</b>. Previsão do Índice da Indústria de Transformação Brasileiro com o Uso Redes Neurais Artificiais.</li>
+<li><b>Hamilton Batista Lima Sobrinho</b>. Técnicas de Machine Learning aplicadas a classificação de clientes de uma distribuidora de derivados de petróleo do Brasil.</li>
+<li><b>Ivalbert dos Santos Pereira</b>. Aplicação de CB-SVM em bases de dados grandes.</li>
+<li><b>Ive de Oliveira Gavazza</b>. Churm Modelling: Predição de churn para uma base de dados de instituição financeira.</li>
+<li><b>José Luís Gonçalves de Almeida</b>. Elucidando o estilo literário das obras de Machado de Assis com técnicas de PLN com mineração de texto e aprendizado de máquina.</li>
+<li><b>Júnia Cristina Ortiz Matos</b>. Youtube, redes de influência e polarização: avaliando o posicionamento político de influenciadores digitais.</li>
+<li><b>Laion Lima Boaventura</b>. Visualização Dinâmica Sobre as Empresas Brasileiras.</li>
+<li><b>Lucas Pereira da Silva Souza</b>. Desenvolvimento de um classificador usando relatos dos assistidos da defensoria pública da Bahia.</li>
+<li><b>Murilo Martins de Souza</b>. Métodos Quantitativos de Previsão de Vendas: Aplicado a uma Companhia de Insumos Agrícolas.</li>
+<li><b>Nelci dos Santos Gomes</b>. Uma arquitetura big data analytics para integração de sistemas com fontes heterogêneos.</li>
+<li><b>Thaline Ferreira Silva</b>. Aperfeiçoando a coleta de dados disponibilizados por um site do governo dos Estados Unidos através de web scraping: uma aplicação com as taxas de incidência de lesões ou doenças relacionadas ao trabalho.</li>
+<li><b>Yandreson Carvalho Cavalcante</b>. Modelo para previsão de chance de um paciente retornar para uma Unidade de Terapia Intensiva (UTI) durante a mesma hospitalização após receber alta de uma UTI.</li>
+<li><b>Mauricio Antônio Reuse de Andrade</b>. Rastreamento indoor utilizando API de reconhecimento facial da azure.</li>
+</ul>
+```
+
+:::

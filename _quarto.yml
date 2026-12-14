@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - img/
+    - downloads/
+    - CNAME
+
+lang: pt-BR
+
+website:
+  title: "ECD-IA · UFBA"
+  description: "Especialização em Ciência de Dados e Inteligência Artificial — Departamento de Estatística, IME/UFBA. Curso a distância, 360 h."
+  site-url: https://ecdia.ufba.br
+  favicon: img/marca/ecdia-favicon-32.png
+  open-graph:
+    image: img/marca/ecdia-favicon-180.png
+  page-navigation: false
+  navbar:
+    logo: img/marca/ecdia-horizontal-negativo.svg
+    logo-alt: "ECD | IA"
+    title: false
+    background: "#0B2545"
+    foreground: "#FFFFFF"
+    right:
+      - text: Sobre
+        href: sobre.qmd
+      - text: Disciplinas
+        href: disciplinas.qmd
+      - text: Corpo docente
+        href: docentes.qmd
+      - text: TCC
+        href: tcc.qmd
+      - text: Seleção 2027
+        href: selecao.qmd
+      - text: Contato
+        href: contato.qmd
+  page-footer:
+    background: "#0B2545"
+    left: |
+      **Especialização em Ciência de Dados e Inteligência Artificial**<br>
+      Departamento de Estatística · Instituto de Matemática e Estatística · UFBA
+    right: |
+      [selecao.ecdia@gmail.com](mailto:selecao.ecdia@gmail.com) · (71) 3283-6300<br>
+      © 2027 ECD-IA · DEST/IME/UFBA
+
+format:
+  html:
+    theme: [cosmo, styles/ecdia.scss]
+    toc: false
+    page-layout: full
+    title-block-banner: false
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="apple-touch-icon" href="img/marca/ecdia-favicon-180.png">
